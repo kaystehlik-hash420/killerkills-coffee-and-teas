@@ -27,6 +27,14 @@ loom {
             runDir('runs/server')
             programArg '--nogui'
         }
+        gametest {
+            server()
+            setConfigName('Fabric Game Test')
+            ideConfigGenerated(true)
+            runDir('runs/gametest')
+            programArg '--nogui'
+            vmArg '-Dfabric-api.gametest'
+        }
     }
 }
 

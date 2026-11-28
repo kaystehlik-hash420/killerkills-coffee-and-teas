@@ -15,6 +15,9 @@
     "entrypoints": {
         "main": [
             "com.killerkill.coffeeteas.CoffeeTeas"
+        ],
+        "fabric-gametest": [
+            "com.killerkill.coffeeteas.FabricTeaGameTests"
         ]
     },
     "depends": {

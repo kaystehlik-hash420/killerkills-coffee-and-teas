@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": { "B": "minecraft:brick" },
+  "pattern": ["B B", " B "],
+  "result": { "count": 4, "id": "killerkills_coffee_teas:mug" }
+}
