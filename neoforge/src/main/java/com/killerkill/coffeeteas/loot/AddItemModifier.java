@@ -1,6 +1,7 @@
 package com.killerkill.coffeeteas.loot;
 
 import com.killerkill.coffeeteas.Constants;
+import com.killerkill.coffeeteas.tea.TeaSeeds;
 import com.mojang.serialization.MapCodec;
 import com.mojang.serialization.codecs.RecordCodecBuilder;
 import it.unimi.dsi.fastutil.objects.ObjectArrayList;
@@ -35,6 +36,9 @@ public class AddItemModifier extends LootModifier {
 
     @Override
     protected ObjectArrayList<ItemStack> doApply(ObjectArrayList<ItemStack> generatedLoot, LootContext context) {
+        if (context.getRandom().nextFloat() >= TeaSeeds.DROP_CHANCE) {
+            return generatedLoot;
+        }
         generatedLoot.add(new ItemStack(this.item));
         return generatedLoot;
     }

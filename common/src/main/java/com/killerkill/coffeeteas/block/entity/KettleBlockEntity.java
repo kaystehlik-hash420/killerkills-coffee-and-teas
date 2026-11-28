@@ -45,7 +45,7 @@ public class KettleBlockEntity extends BlockEntity {
         return true;
     }
 
-    public boolean addIngredient(ItemStack stack) {
+    public boolean addIngredient(ItemStack stack, boolean consume) {
         Item item = stack.getItem();
         if (stack.isEmpty() || !this.accepts(item)) {
             return false;
@@ -55,7 +55,9 @@ public class KettleBlockEntity extends BlockEntity {
         } else {
             this.second = item;
         }
-        stack.shrink(1);
+        if (consume) {
+            stack.shrink(1);
+        }
         this.changed();
         return true;
     }

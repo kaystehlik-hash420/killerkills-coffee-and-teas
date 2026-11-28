@@ -29,4 +29,34 @@ public class FabricTeaGameTests {
     public void calmTea(GameTestHelper helper) {
         TeaGameTests.calmTea(helper);
     }
+
+    @GameTest(structure = "minecraft:empty", maxTicks = 100)
+    public void creativeKeepsIngredient(GameTestHelper helper) {
+        TeaGameTests.creativeKeepsIngredient(helper);
+    }
+
+    @GameTest(structure = "minecraft:empty", maxTicks = 100)
+    public void blackAndGlow(GameTestHelper helper) {
+        TeaGameTests.blackAndGlow(helper);
+    }
+
+    @GameTest(structure = "minecraft:empty", maxTicks = 100)
+    public void growAndHarvest(GameTestHelper helper) {
+        TeaGameTests.growAndHarvest(helper);
+    }
+
+    @GameTest(structure = "minecraft:empty", maxTicks = 100)
+    public void campfireDries(GameTestHelper helper) {
+        TeaGameTests.campfireDries(helper);
+    }
+
+    @GameTest(structure = "minecraft:empty", maxTicks = 100)
+    public void seedDrops(GameTestHelper helper) {
+        TeaGameTests.seedDrops(helper);
+    }
+
+    @GameTest(structure = "minecraft:empty", maxTicks = 100)
+    public void tradeCompostCutout(GameTestHelper helper) {
+        TeaGameTests.tradeCompostCutout(helper);
+    }
 }

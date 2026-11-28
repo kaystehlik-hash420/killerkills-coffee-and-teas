@@ -20,5 +20,11 @@ public final class CoffeeTeasGameTests {
         event.registerTest(Constants.id("four_pours"), new CallbackGameTest(data, TeaGameTests::fourPours));
         event.registerTest(Constants.id("green_tea"), new CallbackGameTest(data, TeaGameTests::greenTea));
         event.registerTest(Constants.id("calm_tea"), new CallbackGameTest(data, TeaGameTests::calmTea));
+        event.registerTest(Constants.id("creative_keeps_ingredient"), new CallbackGameTest(data, TeaGameTests::creativeKeepsIngredient));
+        event.registerTest(Constants.id("black_and_glow"), new CallbackGameTest(data, TeaGameTests::blackAndGlow));
+        event.registerTest(Constants.id("grow_and_harvest"), new CallbackGameTest(data, TeaGameTests::growAndHarvest));
+        event.registerTest(Constants.id("campfire_dries"), new CallbackGameTest(data, TeaGameTests::campfireDries));
+        event.registerTest(Constants.id("seed_drops"), new CallbackGameTest(data, TeaGameTests::seedDrops));
+        event.registerTest(Constants.id("trade_compost_cutout"), new CallbackGameTest(data, TeaGameTests::tradeCompostCutout));
     }
 }

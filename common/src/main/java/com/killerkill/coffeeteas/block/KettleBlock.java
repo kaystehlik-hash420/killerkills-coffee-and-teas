@@ -86,7 +86,7 @@ public class KettleBlock extends BaseEntityBlock {
             level.playSound(null, pos, SoundEvents.BOTTLE_FILL, SoundSource.BLOCKS, 1.0F, 1.0F);
             return InteractionResult.SUCCESS;
         }
-        if (kettle.addIngredient(stack)) {
+        if (kettle.addIngredient(stack, !player.hasInfiniteMaterials())) {
             return InteractionResult.SUCCESS;
         }
         return InteractionResult.PASS;

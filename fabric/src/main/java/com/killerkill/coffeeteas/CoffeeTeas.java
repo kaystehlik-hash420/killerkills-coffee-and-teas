@@ -44,9 +44,6 @@ public class CoffeeTeas implements ModInitializer {
         Registry.register(BuiltInRegistries.BLOCK_ENTITY_TYPE, Constants.id("kettle"), CoffeeTeasContent.KETTLE_BE);
         Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB, Constants.id("main"), TAB);
         LootTableEvents.MODIFY.register((key, table, source, registries) -> {
-            if (!source.isBuiltin()) {
-                return;
-            }
             ResourceKey<LootTable> grass = ResourceKey.create(Registries.LOOT_TABLE, Identifier.withDefaultNamespace("blocks/short_grass"));
             if (!grass.equals(key)) {
                 return;
