@@ -24,7 +24,7 @@ public class CoffeeTeas {
 
     public CoffeeTeas(IEventBus bus) {
         bus.addListener(CoffeeTeas::register);
-        bus.addListener(CoffeeTeasGameTests::register);
+        CoffeeTeasGameTests.register(bus);
         AddItemModifier.LOOT_MODIFIERS.register(bus);
         CommonClass.init();
     }
