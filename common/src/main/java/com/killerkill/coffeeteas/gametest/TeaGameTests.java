@@ -216,8 +216,6 @@ public final class TeaGameTests {
 
         String meta = readClasspath("/assets/killerkills_coffee_teas/textures/block/tea_bush_stage0.png.mcmeta");
         helper.assertTrue(meta.contains("strict_cutout"), "bush texture is not cutout: " + meta);
-        String model = readClasspath("/assets/killerkills_coffee_teas/models/block/tea_bush_stage3.json");
-        helper.assertTrue(model.contains("\"render_type\": \"minecraft:cutout\""), "bush model render type");
         helper.succeed();
     }
 

@@ -1,20 +1,17 @@
 # Killerkill's coffee and tea's
 
-Cozy tea for NeoForge and Fabric on Minecraft 26.3. Shared logic is in `common`. `neoforge` and `fabric` only hold entrypoints, grass-seed loot, and game tests.
+Cozy tea for Fabric on Minecraft 26.3. Shared logic is in `common`. `fabric` holds the entrypoint, grass-seed loot, and game tests.
 
 Based on the [MultiLoader template](https://github.com/jaredlll08/MultiLoader-Template) branch `26.3`.
 
-Mappings are Mojang's official names (NeoForm, and Fabric Loom's default). Parchment has no published 26.3 export.
+Mappings are Mojang's official names, which Fabric Loom uses by default. Parchment has no published 26.3 export.
 
 Gradle itself must run on Java 25.
 
 ```
 ./gradlew build
-./gradlew :neoforge:runServer
 ./gradlew :fabric:runServer
-./gradlew :neoforge:runGameTestServer
 ./gradlew :fabric:runGametest
-./gradlew :neoforge:runClient
 ./gradlew :fabric:runClient
 ```
 

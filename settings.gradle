@@ -25,4 +25,3 @@ rootProject.name = 'killerkills-coffee-and-teas'
 includeBuild('build-logic')
 include('common')
 include('fabric')
-include('neoforge')
