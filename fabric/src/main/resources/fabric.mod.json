@@ -12,9 +12,13 @@
     },
     "license": "${license}",
     "environment": "*",
+    "accessWidener": "killerkills_coffee_teas.accesswidener",
     "entrypoints": {
         "main": [
             "com.killerkill.coffeeteas.CoffeeTeas"
+        ],
+        "client": [
+            "com.killerkill.coffeeteas.CoffeeTeasClient"
         ],
         "fabric-gametest": [
             "com.killerkill.coffeeteas.FabricTeaGameTests"

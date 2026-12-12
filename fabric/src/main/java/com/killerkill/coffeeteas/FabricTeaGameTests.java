@@ -6,6 +6,11 @@ import net.minecraft.gametest.framework.GameTestHelper;
 
 public class FabricTeaGameTests {
     @GameTest(structure = "minecraft:empty", maxTicks = 100)
+    public void modPresenceFlag(GameTestHelper helper) {
+        TeaGameTests.modPresenceFlag(helper);
+    }
+
+    @GameTest(structure = "minecraft:empty", maxTicks = 100)
     public void noHeat(GameTestHelper helper) {
         TeaGameTests.noHeat(helper);
     }

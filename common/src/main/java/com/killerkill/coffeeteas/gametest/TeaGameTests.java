@@ -1,6 +1,7 @@
 package com.killerkill.coffeeteas.gametest;
 
 import com.killerkill.coffeeteas.Constants;
+import com.killerkill.coffeeteas.ModPresence;
 import com.killerkill.coffeeteas.block.TeaBushBlock;
 import com.killerkill.coffeeteas.block.entity.KettleBlockEntity;
 import com.killerkill.coffeeteas.content.CoffeeTeasContent;
@@ -50,6 +51,16 @@ public final class TeaGameTests {
     private static final BlockPos KETTLE = BlockPos.ZERO;
 
     private TeaGameTests() {}
+
+    public static void modPresenceFlag(GameTestHelper helper) {
+        ModPresence.reset();
+        helper.assertTrue(!ModPresence.present(), "flag started set");
+        ModPresence.set(true);
+        helper.assertTrue(ModPresence.present(), "flag did not set");
+        ModPresence.reset();
+        helper.assertTrue(!ModPresence.present(), "flag did not reset");
+        helper.succeed();
+    }
 
     public static void noHeat(GameTestHelper helper) {
         place(helper, false);
