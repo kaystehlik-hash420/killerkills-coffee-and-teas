@@ -1,10 +1,13 @@
 package com.killerkill.coffeeteas;
 
 import com.killerkill.coffeeteas.content.CoffeeTeasContent;
+import com.killerkill.coffeeteas.network.ModMarkerPayload;
 import com.killerkill.coffeeteas.tea.TeaSeeds;
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.creativetab.v1.FabricCreativeModeTab;
 import net.fabricmc.fabric.api.loot.v3.LootTableEvents;
+import net.fabricmc.fabric.api.networking.v1.PayloadTypeRegistry;
+import net.fabricmc.fabric.api.networking.v1.ServerPlayNetworking;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.ItemStack;
@@ -31,6 +34,9 @@ public class CoffeeTeas implements ModInitializer {
             .title(Component.translatable("itemGroup." + Constants.MOD_ID))
             .icon(() -> new ItemStack(CoffeeTeasContent.MUG))
             .displayItems((parameters, output) -> {
+                if (!ModPresence.present()) {
+                    return;
+                }
                 for (var item : CoffeeTeasContent.creativeItems()) {
                     output.accept(item);
                 }
@@ -39,6 +45,8 @@ public class CoffeeTeas implements ModInitializer {
 
     @Override
     public void onInitialize() {
+        PayloadTypeRegistry.serverboundPlay().register(ModMarkerPayload.TYPE, ModMarkerPayload.CODEC);
+        ServerPlayNetworking.registerGlobalReceiver(ModMarkerPayload.TYPE, (payload, context) -> {});
         CoffeeTeasContent.registerBlocks((id, block) -> Registry.register(BuiltInRegistries.BLOCK, id, block));
         CoffeeTeasContent.registerItems((id, item) -> Registry.register(BuiltInRegistries.ITEM, id, item));
         Registry.register(BuiltInRegistries.BLOCK_ENTITY_TYPE, Constants.id("kettle"), CoffeeTeasContent.KETTLE_BE);
