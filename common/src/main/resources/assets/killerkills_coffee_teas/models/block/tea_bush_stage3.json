@@ -1,5 +1,4 @@
 {
   "parent": "minecraft:block/cross",
-  "render_type": "minecraft:cutout",
   "textures": { "cross": "killerkills_coffee_teas:block/tea_bush_stage3" }
 }
