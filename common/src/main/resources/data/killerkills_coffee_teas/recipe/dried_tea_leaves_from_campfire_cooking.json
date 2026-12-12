@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "cookingtime": 600,
+  "experience": 0.1,
+  "ingredient": "killerkills_coffee_teas:fresh_tea_leaves",
+  "result": { "id": "killerkills_coffee_teas:dried_tea_leaves" }
+}

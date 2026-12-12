@@ -1,0 +1,30 @@
+{
+  "textures": {
+    "particle": "killerkills_coffee_teas:block/kettle",
+    "all": "killerkills_coffee_teas:block/kettle"
+  },
+  "elements": [
+    { "from": [4, 0, 4], "to": [12, 7, 12], "faces": {
+        "down": {"uv": [4, 4, 12, 12], "texture": "#all", "cullface": "down"},
+        "up": {"uv": [4, 4, 12, 12], "texture": "#all"},
+        "north": {"uv": [4, 9, 12, 16], "texture": "#all"},
+        "south": {"uv": [4, 9, 12, 16], "texture": "#all"},
+        "west": {"uv": [4, 9, 12, 16], "texture": "#all"},
+        "east": {"uv": [4, 9, 12, 16], "texture": "#all"}
+    }},
+    { "from": [6, 7, 6], "to": [10, 10, 10], "faces": {
+        "up": {"uv": [6, 6, 10, 10], "texture": "#all"},
+        "north": {"uv": [6, 6, 10, 9], "texture": "#all"},
+        "south": {"uv": [6, 6, 10, 9], "texture": "#all"},
+        "west": {"uv": [6, 6, 10, 9], "texture": "#all"},
+        "east": {"uv": [6, 6, 10, 9], "texture": "#all"}
+    }},
+    { "from": [10, 4, 6], "to": [14, 6, 8], "faces": {
+        "up": {"uv": [10, 6, 14, 8], "texture": "#all"},
+        "down": {"uv": [10, 6, 14, 8], "texture": "#all"},
+        "north": {"uv": [10, 10, 14, 12], "texture": "#all"},
+        "south": {"uv": [10, 10, 14, 12], "texture": "#all"},
+        "east": {"uv": [6, 10, 8, 12], "texture": "#all"}
+    }}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "type": "killerkills_coffee_teas:add_item",
+  "condition": {
+    "type": "minecraft:all_of",
+    "terms": [
+      { "type": "neoforge:loot_table_id", "loot_table_id": "minecraft:blocks/short_grass" },
+      {
+        "type": "minecraft:location_check",
+        "predicate": { "biomes": "#killerkills_coffee_teas:tea_seed_biomes" }
+      },
+      {
+        "type": "minecraft:inverted",
+        "term": {
+          "type": "minecraft:match_tool",
+          "predicate": { "items": "minecraft:shears" }
+        }
+      }
+    ]
+  },
+  "item": "killerkills_coffee_teas:tea_seeds"
+}
