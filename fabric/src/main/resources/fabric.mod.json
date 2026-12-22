@@ -11,6 +11,7 @@
         "sources": "https://github.com/kaystehlik-hash420/killerkills-coffee-and-teas"
     },
     "license": "${license}",
+    "icon": "assets/killerkills_coffee_teas/icon.png",
     "environment": "*",
     "accessWidener": "killerkills_coffee_teas.accesswidener",
     "entrypoints": {
